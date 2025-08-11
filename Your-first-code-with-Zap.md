@@ -1,4 +1,4 @@
-## Your first code with ZAP
+## Your first code with Zap
 
 [This is also used in the Readme.]
 
