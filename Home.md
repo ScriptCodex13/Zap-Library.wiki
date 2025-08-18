@@ -7,3 +7,5 @@ In this wiki I will explain to you the most important aspects and things to know
 ### Window
 
    [Your first Program](https://github.com/ScriptCodex13/Zap-Library/wiki/Your-first-code-with-ZAP)
+
+Managing and controlling the framerate
