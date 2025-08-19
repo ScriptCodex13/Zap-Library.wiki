@@ -12,4 +12,4 @@ In this wiki I will explain to you the most important aspects and things to know
 
 [A few more functions](https://github.com/ScriptCodex13/Zap-Library/wiki/A-few-more-functions)
 
-Input
+[Input](https://github.com/ScriptCodex13/Zap-Library/wiki/Input)
