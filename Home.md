@@ -11,3 +11,5 @@ In this wiki I will explain to you the most important aspects and things to know
 [Managing and controlling the framerate](https://github.com/ScriptCodex13/Zap-Library/wiki/Managing-and-controlling-the-framerate)
 
 [A few more functions](https://github.com/ScriptCodex13/Zap-Library/wiki/A-few-more-functions)
+
+Input
