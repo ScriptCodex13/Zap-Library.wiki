@@ -13,3 +13,5 @@ In this wiki I will explain to you the most important aspects and things to know
 [A few more functions](https://github.com/ScriptCodex13/Zap-Library/wiki/A-few-more-functions)
 
 [Input](https://github.com/ScriptCodex13/Zap-Library/wiki/Input)
+
+[Input-Controller](https://github.com/ScriptCodex13/Zap-Library/wiki/Input%E2%80%90Controller)
