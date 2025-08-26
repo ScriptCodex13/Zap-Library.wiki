@@ -16,7 +16,7 @@ int main()
 
 	zap::InitGlad();
         
-        window.UpdateViewport(true);
+    window.UpdateViewport(true);
 
 	while (window.Open())
 	{
