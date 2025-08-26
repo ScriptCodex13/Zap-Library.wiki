@@ -4,6 +4,10 @@ In this wiki I will explain to you the most important aspects and things to know
 
 ## Table of Contents
 
+### Setup 
+
+[Project setup](https://github.com/ScriptCodex13/Zap-Library/wiki/Project-setup)
+
 ### Window
 
    [Your first Program](https://github.com/ScriptCodex13/Zap-Library/wiki/Your-first-code-with-ZAP)
