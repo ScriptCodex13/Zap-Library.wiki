@@ -15,6 +15,8 @@ int main()
 	zap::Window window(1290, 720, "Hello Window");
 
 	zap::InitGlad();
+        
+        window.UpdateViewport(true);
 
 	while (window.Open())
 	{
@@ -25,7 +27,6 @@ int main()
 			window.Close();
 		}
 
-		window.UpdateViewport();
 		window.Update();
 		window.Draw();
 
