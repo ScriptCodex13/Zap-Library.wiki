@@ -54,4 +54,4 @@ if(controller.IsConnected())
 
 ### Button Layout
 
-Zap supports the Playstation layout and soon the XBox layout also will be there.
+Zap supports the Playstation layout and soon the XBox layout too.
