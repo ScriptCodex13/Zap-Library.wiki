@@ -6,7 +6,7 @@ In this wiki I will explain to you the most important aspects and things to know
 
 ### Setup 
 
-[Project setup](https://github.com/ScriptCodex13/Zap-Library/wiki/Project-setup)
+[Project setup](https://github.com/ScriptCodex13/Zap-Library/wiki/Project-setup-with-Windows-and-Visual-Studio-2022)
 
 ### Window
 
