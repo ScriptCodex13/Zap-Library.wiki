@@ -52,3 +52,14 @@ Then Open the Build_Premake folder and run the Windows_GenerateVS.bat
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
+
+Open the project Folder and open the Zap_Project.sln File
+
+
+<img width="680" height="280" alt="Step_seven" src="https://github.com/user-attachments/assets/94c19800-ca6b-4fe1-9198-740be1578fee" />
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+## Step 3 - Run the project
+
+Now run the project in Visual Studio. If something is unclear or you are having Issues please let us know on [Discord](https://discord.gg/hr2vjemJSV) or in the [Issues](https://github.com/ScriptCodex13/Zap-Library/issues)
