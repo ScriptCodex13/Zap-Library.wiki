@@ -7,7 +7,7 @@ Now we have got a window, but how do we interact with it ? That is right. Inputs
 Inputs are very easy in Zap:
 
 ```c++
-if(window.GetInput(zap::Key::A, zap::State::EZ_PRESSED))
+if(window.GetInput(zap::Key::A, zap::State::PRESSED))
 {
     std::cout << "A pressed !" << std::endl;
 }
