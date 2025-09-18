@@ -22,6 +22,8 @@ In this wiki I will explain to you the most important aspects and things to know
 
 ## Zap Core
 
+This part contains the lowest abstraction layers basic OpenGL knowledge would be good.
+
 ### Meshes
 
 [Meshes - A little introduction](https://github.com/ScriptCodex13/Zap-Library/wiki/Meshes-%E2%80%90-A-little-introduction)
