@@ -196,3 +196,15 @@ The parameters work as following
 2. specify how many indexes you jump until the next point of three vertices.
 3. specify how many indexes belong to your point
 4. specify your start index for reading
+
+## Now what's in the Update loop ?
+
+You can see three mesh calls in the loop:
+
+```c++
+mesh.UseProgram();
+mesh.Bind();
+mesh.Draw(3);
+```
+
+The .Bind() call will tell OpenGL to use the in .Finish() compiled shader program and bind the VAO (vertex array object). Mesh .Draw(...) writes the pixels to the framebuffer (draws the mesh on the window). And what's the purpose of .UseProgram() ? It is already called in .Bind(). But if you are handling multiple meshes you need to call uniform changes or loop calls from the mesh between .UseProgram() and .Bind() so everything works as expected.
