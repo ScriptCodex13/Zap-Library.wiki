@@ -177,7 +177,7 @@ In OpenGL terms it creates all shaders, compiles them into a shader program, set
   
 **vertices/indices in Zap**
 
-The coordinates of each axis in the model matrix reaches from -1 to 1 the point 0,0 is in the middle of the screen. Don't worry about the z axis for now it will be used for the depth of a mesh. So it stayed as the same as OpenGL.
+The coordinates of each axis in the model matrix reaches from -1 to 1 the point 0,0 is in the middle of the screen. Don't worry about the z axis for now it will be used for the depth of a mesh. So it stayed the same as in OpenGL.
 
 But you probably asked yourself:  why does mesh.Draw(3) need a parameter? I will explain. So we provided some indices there and they are used to use a point for multiple triangles, in for example, a rectangle. Because these points are overlapping, so you can save performance. Draw uses the size of the indices vector to know how much points it has to draw, but if the indices are empty it requires the amount of vertices that should be drawn.
 
@@ -192,7 +192,7 @@ mesh.SetAttribPointer(0, 3, 3, 0);
 ```
 
 The parameters work as following 
-1. specify the location you are reading in the shader for example: layout(location = 0) vec3 aPos | the location you need to specify is 0.
-2. specify how many values you use for each point.
+1. specify the location you are reading in the shader for example: layout(location = 0) vec3 aPos from your shader -> the location you need to specify is 0
+2. specify how many indexes you jump until the next point of three vertices.
 3. specify how many indexes belong to your point
-4. specify your start index
+4. specify your start index for reading
