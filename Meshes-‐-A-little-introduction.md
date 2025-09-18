@@ -1,4 +1,4 @@
-# Meshes
+# Meshes - A little introduction
 
 So we got a window now but how do we draw something ? Like a triangle ! 
 
@@ -183,4 +183,16 @@ But you probably asked yourself:  why does mesh.Draw(3) need a parameter? I will
 
 **Reading the vertices and indices with shaders**
 
+The vertex attribute pointer behaves the same as in OpenGL: You set a layout, then read the vertex data in the shader. So we abstracted the process of creating one a little bit.
 
+```c++
+mesh.SetAttribPointer(0, 3, 3, 0);
+
+//Call .Finish() afterwards !
+```
+
+The parameters work as following 
+1. specify the location you are reading in the shader for example: layout(location = 0) vec3 aPos | the location you need to specify is 0.
+2. specify how many values you use for each point.
+3. specify how many indexes belong to your point
+4. specify your start index
