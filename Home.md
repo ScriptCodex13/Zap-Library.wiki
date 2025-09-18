@@ -22,7 +22,7 @@ In this wiki I will explain to you the most important aspects and things to know
 
 ## Zap Core
 
-This part contains the lowest abstraction layers basic OpenGL knowledge would be good.
+This part contains the lowest abstraction layers. Basic OpenGL knowledge would be good.
 
 ### Meshes
 
