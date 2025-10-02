@@ -73,6 +73,8 @@ int main()
 
 ```
 
+Please be aware of the base resolution of your window. For example we created a window with a resolution/ scale of 1290x720 pixels. So this would be our base resolution. If we maximize the window on a FullHD Monitor the new scale in pixel of our window would be 1920x1080. But the content is upscaled. Zap needs the original intended resolution of your window to scale some of its elemnts properly. If you don't specify the original resolution will be set to 1920x1080. 
+ 
 **Multiple windows:**
 
 In OpenGL Only one window can exist per thread, so if you want to create more than one, you have to create and handle them in different threads. But it's important to also call the other functions in the same thread as their window. 
