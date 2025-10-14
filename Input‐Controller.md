@@ -32,7 +32,7 @@ The controller has two types of inputs.
 For one we have got the Buttons which can be handled like the keyboard inputs with a function call:
 
 ```c++
-if(controller.IsConnected)
+if(controller.IsConnected())
 {
     if(controller.GetButton(zap::ControllerButtonsPS::CROSS, zap::State::EZ_PRESSED))
     {
