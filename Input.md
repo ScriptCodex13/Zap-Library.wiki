@@ -11,9 +11,32 @@ if(window.GetInput(zap::Key::A, zap::State::PRESSED))
 {
     std::cout << "A pressed !" << std::endl;
 }
+
+if(window.GetInput(zap::Key::A, zap::State::RELEASED))
+{
+    std::cout << "A released !" << std::endl;
+}
 ```
 
 You call GetInput() and specify the button on your keyboard and if you want to check if it is pressed or released.
+
+
+You can also use isKeyPressed or isKeyReleased and specify the Key as a Parameter:
+
+```c++
+if(window.isKeyPressed(zap::Key::A))
+{
+    std::cout << "A pressed !" << std::endl;
+}
+
+if(window.isKeyReleased(zap::Key::A))
+{
+    std::cout << "A released !" << std::endl;
+}
+
+
+```
+
 
 **Mouse inputs**
 
