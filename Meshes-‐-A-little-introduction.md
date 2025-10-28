@@ -193,7 +193,7 @@ mesh.SetAttribPointer(0, 3, 3, 0);
 
 The parameters work as following 
 1. specify the location you are reading in the shader for example: layout(location = 0) vec3 aPos from your shader -> the location you need to specify is 0
-2. specify how many indexes you jump until the next point of three vertices.
+2. specify how many indexes you jump until the next point of three (or more/less) coordinates.
 3. specify how many indexes belong to your point
 4. specify your start index for reading
 
