@@ -4,7 +4,7 @@ Requirements
 
 - OS: Windows
 - Visual Studio 2022
-- git Bash installed or any opportunity to clone the repository
+- git Bash installed or any opportunity to clone the repository (not necessary but is used in this tutorial)
 
 ## Step 1 - Clone this repository
 
