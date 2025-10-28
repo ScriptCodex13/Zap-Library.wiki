@@ -44,7 +44,7 @@ Open the repository folder
 Then Open the Build_Premake\Windows folder and run the Windows_GenerateVS.bat.
 
 
-There is also a file which is named Windows_GenerateVS_multiple_folders.bat. It also generates a project solution but with the Application and Zap Project seperated in other folders of the repository.
+There is also a file which is named Windows_GenerateVS_multiple_folders.bat. It also generates a project solution but with the Application and Zap Project seperated in different folders of the repository.
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
