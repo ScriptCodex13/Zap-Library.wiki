@@ -4,7 +4,7 @@ Requirements
 
 - OS: Windows
 - Visual Studio 2022
-- git installed for windows command prompt
+- git Bash installed or any opportunity to clone the repository
 
 ## Step 1 - Clone this repository
 
@@ -32,7 +32,7 @@ In the end you should see this:
 [Download](https://github.com/ScriptCodex13/Zap-Library/archive/refs/heads/main.zip) the .zip file of this project and extract it in your repository folder.
 
 
-## Step 2 - Build the Solution using Premake
+## Step 2 - Create the solution file using Premake
 
 Open the repository folder
 
