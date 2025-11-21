@@ -37,4 +37,4 @@ window.SetVSync(true) // true(enable) or false(disable)
 
 **Before you enable this in every project**
 
-VSync comes with the cost of a higher input lag. Which essentially means that your application is less responsive. So for a fast FPS shooter you shouldn't use VSync.
+VSync comes with the cost of a higher input lag. Which essentially means that your application is less responsive. So for a fast FPS shooter you should consider using VSync.
