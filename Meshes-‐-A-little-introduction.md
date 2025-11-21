@@ -177,13 +177,14 @@ In OpenGL terms it creates all shaders, compiles them into a shader program, set
   
 **vertices/indices in Zap**
 
-The coordinates of each axis in the model matrix reaches from -1 to 1 the point 0,0 is in the middle of the screen. Don't worry about the z axis for now it will be used for the depth of a mesh. So it stayed the same as in OpenGL.
+The coordinates of each axis in the model matrix reaches from -1 to 1 the point 0,0 is in the middle of the screen. Don't worry about the z axis for now it will be used for the depth of a mesh.
 
-But you probably asked yourself:  why does mesh.Draw(3) need a parameter? I will explain. So we provided some indices there and they are used to use a point for multiple triangles, in for example, a rectangle. Because these points are overlapping, so you can save performance. Draw uses the size of the indices vector to know how much points it has to draw, but if the indices are empty it requires the amount of vertices that should be drawn.
+So why does mesh.Draw(3) need a parameter? I will explain. We provided some indices there and they are used to use a point for multiple triangles, in for example, a rectangle. Because these points are overlapping, you don't need every single one. That means can save performance. 
+Draw uses the size of the indices vector to know how much points it has to draw, but if the indices are empty it requires the amount of vertices that should be drawn.
 
 **Reading the vertices and indices with shaders**
 
-The vertex attribute pointer behaves the same as in OpenGL: You set a layout, then read the vertex data in the shader. So we abstracted the process of creating one a little bit.
+The vertex attribute pointer behaves the same as in OpenGL: You set a layout, then read the vertex data in the shader. We abstracted the process of creating one a little bit.
 
 ```c++
 mesh.SetAttribPointer(0, 3, 3, 0);
