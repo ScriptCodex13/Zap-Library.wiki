@@ -10,7 +10,7 @@ With Zap we are communicating with the graphics card or device of your computer 
 
 Graphics cards calculate the pixel values on your screen. The way we draw things such as objects is by using triangles. But converting a list of coordinates in some raster image takes multipe steps. These steps have got their own programs called shaders. With these shaders you can modify the final result on your screen. I wont go over them in detail but if you are interested, take a look at this [link](https://learnopengl.com/Getting-started/Hello-Triangle) to LearnOpenGL.com. 
 
-We are only looking at two shaders for now: The vertex shader and the fragment shader. With the vertex shader you decide how the coordinates(vertices) you provide should be interpreted it is often used to apply transformations to your shape. The fragment shader tells your device how to color the pixels which your shape should have.
+We are only looking at two shaders for now: The vertex shader and the fragment shader. With the vertex shader you decide how the coordinates(vertices) you provide should be interpreted. It is often used to apply transformations to your shape. The fragment shader tells your device how to color the pixels of your shape.
 
 ## Ok - let's start
 
