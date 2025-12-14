@@ -19,7 +19,7 @@ As you can guess the Draw() function is needed for calculating the FPS and frame
 
 ### Delta
 
-Lets say we our triangle moves with x += 0.1 every frame. But what if the FPS is 120 ? It runs twice as fast. But Developers found a way around that by using delta. In most cases it is just the frametime in seconds. It is then multiplied by the velocity (and a base speed) of in this example, your moving triangle. Zap does provide a function to get it. The function returns a float.
+Lets say our triangle moves with x += 0.1 every frame. But what if the FPS is 120 ? It runs twice as fast. But Developers found a way around that by using delta. In most cases it is just the frametime in seconds. It is then multiplied by the velocity (and a base speed) of in this example, your moving triangle. Zap does provide a function to get it. The function returns a float.
 
 ```c++
 float delta = window.GetDelta();
