@@ -18,9 +18,16 @@ window.SetTitle("New Title");
 You can also maximize and minimize the window:
 
 ```c++
-window.Maxemize();
+window.Maximize();
 window.Minimize();
 ```
+
+For setting it to fullscreen you type
+
+```c++
+window.SetFullscreen(true); // true = enable, false = disable
+```
+If you want to provide a custom GLFWmonitor you can specify it in the second parameter.
 
 ## Window size and position
 
@@ -33,5 +40,15 @@ window.SetSize(600, 600);
 You can also change its position on the screen:
 
 ```c++
-window.SetPosition(200, 200);
+window.SetPosition(200, 200); // In pixels
+```
+
+## Mouse functions
+
+```c++
+window.HideCursor(true) // Hide or unhide the cursor in the window
+```
+
+```c++
+window.SetCursorinCameraMode
 ```
