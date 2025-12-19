@@ -20,10 +20,10 @@ In this wiki I will explain to you the most important aspects and things to know
 
 [Input-Controller](https://github.com/ScriptCodex13/Zap-Library/wiki/Input%E2%80%90Controller)
 
-## Zap Core - The Graphics segment
-
-This part contains the lowest abstraction layers. Basic OpenGL knowledge would be good.
+## The Graphics segment
 
 ### Meshes
 
 [Meshes - A little introduction](https://github.com/ScriptCodex13/Zap-Library/wiki/Meshes-%E2%80%90-A-little-introduction)
+
+[Shaders](https://github.com/ScriptCodex13/Zap-Library/wiki/Shaders)
