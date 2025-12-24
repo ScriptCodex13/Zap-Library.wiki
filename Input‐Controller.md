@@ -34,7 +34,7 @@ For one we have got the Buttons which can be handled like the keyboard inputs wi
 ```c++
 if(controller.IsConnected())
 {
-    if(controller.GetButton(zap::ControllerButtonsPS::CROSS, zap::State::EZ_PRESSED))
+    if(controller.GetButton(zap::ControllerButtonsPS::CROSS, zap::State::PRESSED))
     {
         std::cout << "X pressed !" << std::endl;
     }
@@ -54,4 +54,23 @@ if(controller.IsConnected())
 
 ### Button Layout
 
-Zap supports the Playstation layout and soon the XBox layout too.
+If you use a XBox controller the inputs are very similar. Here are the examples but with the XBox layout.
+
+```c++
+if(controller.IsConnected())
+{
+    if(controller.GetButton(zap::ControllerButtonsXB::A, zap::State::PRESSED))
+    {
+        std::cout << "A pressed !" << std::endl;
+    }
+}
+```
+
+```c++
+if(controller.IsConnected())
+{
+    float LT = controller.GetTrigger(zap::ControllerTriggersXB::LT);
+
+    std::cout << LT << std::endl;
+}
+```
