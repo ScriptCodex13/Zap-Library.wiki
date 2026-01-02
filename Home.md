@@ -20,6 +20,10 @@ In this wiki I will explain to you the most important aspects and things to know
 
 [Input-Controller](https://github.com/ScriptCodex13/Zap-Library/wiki/Input%E2%80%90Controller)
 
+## Util
+
+[Debugging with zap](https://github.com/ScriptCodex13/Zap-Library/wiki/Debugging-with-Zap-system)
+
 ## The Graphics segment
 
 ### Meshes
