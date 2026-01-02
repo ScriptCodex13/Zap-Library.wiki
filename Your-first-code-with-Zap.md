@@ -6,7 +6,7 @@
 
 ```c++
 
-#include "Zap.h"
+#include <Zap.h>
 
 int main()
 {
@@ -43,13 +43,19 @@ zap::Init();
 zap::Delete();
 ```
 You use these functions to manage the APIs OpenGL resources. Every call from Zap must be called between these two functions.
+Init selects OpenGL 3.3 if you call it without parameters. If you want to use a newer version you can fill in the major and minor version as first and second parameter.
+
+```c++
+zap::Init(4, 6) // OpenGL 4.6
+```
+
 
 ```c++
 zap::Window window(1290, 720, "Hello Window");
 ```
 We create a new Window class here. We specify the width and height and the Title of the window. If you also provide a GLFWmonitor the window starts in Fullscreen. 
 
-You can also create a a GLFWwindow Instance manually and then give it to the Windowclass. (Managing it is then handled by the API) :
+You can also create a a GLFWwindow Instance manually and then give it to the window. (Managing it is then handled by the API) :
 
 ```c++
 
@@ -62,7 +68,7 @@ int main()
         
         GLFWwindow* native_window = glfwCreateWindow(600, 600, "Native Window", NULL, NULL);
 
-        glfwMakeContextCurrent(native_window); // You need to call that yourself !
+        glfwMakeContextCurrent(native_window); // You need to call that yourself
 
         zap::InitGlad();
 
@@ -73,7 +79,7 @@ int main()
 
 ```
 
-Please be aware of the base resolution of your window. For example we created a window with a resolution/ scale of 1290x720 pixels. So this would be our base resolution. If we maximize the window on a FullHD Monitor the new scale in pixel of our window would be 1920x1080. But the content is upscaled. Zap needs the original intended resolution of your window to scale some of its elemnts properly. If you don't specify the original resolution will be set to 1920x1080. 
+Please be aware of the base resolution of your window. For example we created a window with a resolution/ scale of 1290x720 pixels. So this would be our base resolution. If we maximize the window on a FullHD Monitor the new scale in pixel of our window would be 1920x1080. But the content is upscaled. Zap sometimes needs the original intended resolution of your window to scale some of its elements properly. In the default zap::Window class constructor the base resolution is handled automatically but if you provide a extern GLFWwindow you need to specify the base resolution. If not it will be set to 1920x1080.
  
 **Multiple windows:**
 
