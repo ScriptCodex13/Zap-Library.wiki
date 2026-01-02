@@ -1,4 +1,4 @@
-# Debugging with Zap´s logging system
+# Debugging with Zap
 
 Zap uses its own logging system to write debug messages, notifications, errors... to your console. Users of the Library can also use it for printing anything to the console.
 
