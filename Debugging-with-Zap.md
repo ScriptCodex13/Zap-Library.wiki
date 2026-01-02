@@ -13,7 +13,7 @@ int main()
 	messages::PrintMessage("Test", "Example.cpp", MessageTypes::api_core_info);          // green (never shows file)
 	messages::PrintMessage("Test", "Example.cpp", MessageTypes::notification);           // white
 	messages::PrintMessage("Test", "Example.cpp", MessageTypes::important_notification); // blue
-	messages::PrintMessage("Test", "Example.cpp", MessageTypes::warning);		     // yellow
+	messages::PrintMessage("Test", "Example.cpp", MessageTypes::warning);		         // yellow
 	messages::PrintMessage("Test", "Example.cpp", MessageTypes::error);                  // red
 	messages::PrintMessage("Test", "Example.cpp", MessageTypes::fatal_error);            // dark red
 }
