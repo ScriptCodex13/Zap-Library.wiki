@@ -24,9 +24,9 @@ And here is the result:
 
 <img width="416" height="160" alt="Output" src="https://github.com/user-attachments/assets/70b58b0b-8d32-490b-9544-629a81f11ce9" />
 
-You can see that the enums in the third paramter specify the type of the message which changes the appearance of the message and the first one the content of the message. The second argument is for printing out the orign of the error in our example the file "Example.cpp". If you don't want this to show up in your messages you can specify that in the fourth parameter (true = show, false = do not show).
+You can see that the enums in the third paramter to specify the type of the message which changes the appearance of the message. And the first one determines the content of the message. The second argument is for printing out the orign of the error in our example the file "Example.cpp". If you don't want this to show up in your messages you can specify that in the fourth parameter (true = show, false = do not show).
 
-If you want zap to dont show any of it's debug messages from this function you can use 
+If you want zap to dont show any of the debug messages you can use 
 
 ```c++
 ZAP_DISABLE_OUTPUTS(true) // true = disable | false = enable
