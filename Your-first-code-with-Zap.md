@@ -100,7 +100,6 @@ while (window.Open())
 			window.Close();
 		}
 
-		window.UpdateViewport();
 		window.Update();
 		window.Draw();
 
