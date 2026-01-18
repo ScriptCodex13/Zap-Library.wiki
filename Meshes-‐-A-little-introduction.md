@@ -8,6 +8,7 @@ So i will give you the whole code for a triangle and then explain step by step h
 
 ```c++
 #include <Zap.h>
+#include <Graphics.h>
 
 std::vector<float> vertices =
 {
@@ -80,10 +81,11 @@ inline const char* defaultFragmentShaderSource = R"glsl(
 								)glsl";
 ```
 
-But I will say we use our own shaders so we can control them later on.
+But I would say we use our own shaders so we can control them later on.
 
 ```c++
 #include <Zap.h>
+#include <Graphics.h>
 
 const char* VertexShaderSource = R"glsl(
 										#version 330 core
