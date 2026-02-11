@@ -31,3 +31,5 @@ In this wiki I will explain to you the most important aspects and things to know
 [Meshes - A little introduction](https://github.com/ScriptCodex13/Zap-Library/wiki/Meshes-%E2%80%90-A-little-introduction)
 
 [Shaders](https://github.com/ScriptCodex13/Zap-Library/wiki/Shaders)
+
+[Textures](https://github.com/ScriptCodex13/Zap-Library/wiki/Textures)
