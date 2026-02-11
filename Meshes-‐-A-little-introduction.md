@@ -30,18 +30,20 @@ int main()
 
 	zap::InitGlad();
 
-        //Mesh setup
+    //Mesh setup
 	zap::Mesh mesh(vertices, indices);
 
 	mesh.SetAttribPointer(0, 3, 3, 0);
 
 	mesh.Finish();
-        //
+    //
 
 	window.UpdateViewport(true);
 
 	while (window.Open())
 	{
+        glClear(GL_COLOR_BUFFER_BIT);
+
 		mesh.UseProgram(); // Important for using multiple meshes
 		mesh.Bind();
 		mesh.Draw(3); // Set the number of strides we want to draw because we don't use indices
@@ -146,6 +148,8 @@ int main()
 
 	while (window.Open())
 	{
+        glClear(GL_COLOR_BUFFER_BIT);
+
 		mesh.UseProgram(); // Important for multiple meshes
 		mesh.Bind();
 		mesh.Draw(3);
@@ -212,7 +216,68 @@ mesh.Draw(3);
 
 The .Bind() call will tell OpenGL to use the in .Finish() compiled shader program and bind the VAO (vertex array object). Mesh .Draw(...) writes the pixels to the framebuffer (draws the mesh on the window). And what's the purpose of .UseProgram() ? It is already called in .Bind(). But if you are handling multiple meshes you need to call uniform changes or loop calls from the mesh or OpenGL between .UseProgram() and .Bind().
 
-Some exercises to learn:
+## Indices
+
+You know now how to create a simple triangle with Zap. Let's make two of them!
+
+Just replace your vertices vector with 
+
+```c++
+std::vector<float> vertices =
+{
+	-0.4f, -0.5f, 0.0f,
+	-0.4f, 0.5f, 0.0f,
+	 0.4f, -0.5f, 0.0f,
+    -0.4f, 0.5f, 0.0f,
+     0.4f, 0.5f, 0.0f,
+     0.4f, -0.5f, 0.0f,
+};
+```
+
+and put a 6 as a parameter in mesh.Draw
+
+```c++
+mesh.Draw(6);
+```
+
+If you look at your vertices you can see that two points are identical. That means that we're sending the same data to our GPU which in this case doesn't look like a big of a problem, but just imagine you've got millions of triangles in your scene. We could save a lot of performance if we just use the data again instead of sending more. Luckily we can do exactly that! 
+
+In OpenGL you have to create a EBO. Zap automatically creates a buffer in a zap::Mesh instance. The indices will be used if the indices array is not empty.
+
+So let us replace the vertices again:
+
+```c++
+std::vector<float> vertices =
+{
+	-0.4f, -0.5f, 0.0f,
+	-0.4f, 0.5f, 0.0f,
+	 0.4f, -0.5f, 0.0f,
+     0.4f, 0.5f, 0.0f,
+};
+```
+And here are the indices: 
+
+```c++
+std::vector<unsigned int> indices =
+{
+    0, 1, 2,
+    1, 3, 2
+};
+```
+
+Lastly we delete the parameter in mesh.Draw()
+
+```c++
+mesh.Draw();
+```
+
+The result should be the same. But you've improved the rendering !
+
+### How do the indices work ?
+
+You specify all points of your shape in the vertices. But how do you make triangles out of it ? Because there aren't six points anymore you specify which points your triangle uses from the vertices with indices. So for example in our first triangle we use the points 0, 1 and 2. In the second we need 1, 3 and 2. A point consists of three numbers, the x, y, z coords. You can imagine the vertices as an array now which stores three points in index. We then say which of these indexes we need to create a triangle. 
+
+### Some exercises to practice and learn:
 
 1. Try to draw two triangles one is blue and one red. You can use the same mesh class instance for both or just use two seperate instances of zap::Mesh.
-2. Try to draw a rectangle with two triangles. Maybe even with indices ?
+2. Try to draw a rectangle with two triangles again. You can play around with the vertices and indices.
